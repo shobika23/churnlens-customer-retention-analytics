@@ -1,0 +1,6 @@
+{
+  "name": "ChurnLens",
+  "description": "Interactive customer churn prediction dashboard powered by a trained Logistic Regression classifier, with probability explanations and an exportable Streamlit Python project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

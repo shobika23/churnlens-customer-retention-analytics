@@ -1,0 +1,470 @@
+{
+  "model_name": "Telecom Customer Churn Classifier",
+  "algorithm": "StandardScaler + One-Hot Encoding + L2 Logistic Regression",
+  "version": "1.0",
+  "trained_at": "2026-12-26",
+  "random_seed": 42,
+  "regularization_lambda": 1.2,
+  "dataset": {
+    "name": "Synthetic Telecom Subscription Benchmark",
+    "total_samples": 2400,
+    "train_samples": 1920,
+    "test_samples": 480,
+    "positive_class_rate": 0.3217,
+    "negative_class_count": 1628,
+    "positive_class_count": 772,
+    "description": "Deterministic 2,400-account benchmark generated with seeded multivariate distributions modeling telecom billing, contract term, service tier, and support interactions. Contains zero personal data."
+  },
+  "raw_feature_order": [
+    "tenure",
+    "monthly_charges",
+    "total_charges",
+    "support_tickets",
+    "contract",
+    "internet_service",
+    "payment_method",
+    "tech_support",
+    "paperless_billing",
+    "senior_citizen"
+  ],
+  "encoded_feature_names": [
+    "tenure",
+    "monthly_charges",
+    "total_charges",
+    "support_tickets",
+    "contract_One year",
+    "contract_Two year",
+    "internet_service_Fiber optic",
+    "internet_service_No",
+    "payment_method_Credit card (automatic)",
+    "payment_method_Electronic check",
+    "payment_method_Mailed check",
+    "tech_support_Yes",
+    "paperless_billing_Yes",
+    "senior_citizen_Yes"
+  ],
+  "scaler": {
+    "means": [
+      26.563542,
+      64.915443,
+      1742.680547,
+      1.964063,
+      0.244271,
+      0.220833,
+      0.415625,
+      0.207292,
+      0.213021,
+      0.345833,
+      0.224479,
+      0.288021,
+      0.596875,
+      0.1875
+    ],
+    "stds": [
+      17.325533,
+      25.707252,
+      1421.824097,
+      1.38679,
+      0.429654,
+      0.414808,
+      0.492829,
+      0.405366,
+      0.409442,
+      0.475639,
+      0.417239,
+      0.452841,
+      0.490525,
+      0.390312
+    ]
+  },
+  "coefficients": [
+    -0.563667,
+    0.670084,
+    -0.239444,
+    0.601254,
+    -0.275513,
+    -0.593413,
+    0.231021,
+    -0.29189,
+    -0.074166,
+    0.343202,
+    0.060851,
+    -0.257007,
+    0.152387,
+    0.120223
+  ],
+  "intercept": -1.211338,
+  "metrics": {
+    "accuracy": 0.7979,
+    "precision": 0.705,
+    "recall": 0.6364,
+    "f1": 0.6689,
+    "roc_auc": 0.8501,
+    "log_loss": 0.4384,
+    "cv_accuracy_mean": 0.7948,
+    "cv_accuracy_std": 0.0074,
+    "cv_auc_mean": 0.8506,
+    "confusion_matrix": {
+      "tn": 285,
+      "fp": 41,
+      "fn": 56,
+      "tp": 98
+    }
+  },
+  "roc_curve": [
+    {
+      "fpr": 0,
+      "tpr": 0,
+      "threshold": 1
+    },
+    {
+      "fpr": 0,
+      "tpr": 0,
+      "threshold": 0.97
+    },
+    {
+      "fpr": 0,
+      "tpr": 0,
+      "threshold": 0.95
+    },
+    {
+      "fpr": 0,
+      "tpr": 0.0195,
+      "threshold": 0.93
+    },
+    {
+      "fpr": 0,
+      "tpr": 0.0455,
+      "threshold": 0.9
+    },
+    {
+      "fpr": 0,
+      "tpr": 0.0844,
+      "threshold": 0.88
+    },
+    {
+      "fpr": 0,
+      "tpr": 0.1104,
+      "threshold": 0.85
+    },
+    {
+      "fpr": 0.0031,
+      "tpr": 0.1364,
+      "threshold": 0.82
+    },
+    {
+      "fpr": 0.0061,
+      "tpr": 0.1688,
+      "threshold": 0.8
+    },
+    {
+      "fpr": 0.0123,
+      "tpr": 0.2013,
+      "threshold": 0.78
+    },
+    {
+      "fpr": 0.0153,
+      "tpr": 0.2727,
+      "threshold": 0.75
+    },
+    {
+      "fpr": 0.0184,
+      "tpr": 0.3247,
+      "threshold": 0.72
+    },
+    {
+      "fpr": 0.0215,
+      "tpr": 0.3766,
+      "threshold": 0.7
+    },
+    {
+      "fpr": 0.0368,
+      "tpr": 0.4026,
+      "threshold": 0.68
+    },
+    {
+      "fpr": 0.046,
+      "tpr": 0.461,
+      "threshold": 0.65
+    },
+    {
+      "fpr": 0.0583,
+      "tpr": 0.474,
+      "threshold": 0.63
+    },
+    {
+      "fpr": 0.0706,
+      "tpr": 0.5325,
+      "threshold": 0.6
+    },
+    {
+      "fpr": 0.0736,
+      "tpr": 0.5649,
+      "threshold": 0.57
+    },
+    {
+      "fpr": 0.0859,
+      "tpr": 0.5779,
+      "threshold": 0.55
+    },
+    {
+      "fpr": 0.0982,
+      "tpr": 0.5974,
+      "threshold": 0.53
+    },
+    {
+      "fpr": 0.1258,
+      "tpr": 0.6364,
+      "threshold": 0.5
+    },
+    {
+      "fpr": 0.1472,
+      "tpr": 0.6429,
+      "threshold": 0.47
+    },
+    {
+      "fpr": 0.1595,
+      "tpr": 0.6623,
+      "threshold": 0.45
+    },
+    {
+      "fpr": 0.1656,
+      "tpr": 0.6818,
+      "threshold": 0.42
+    },
+    {
+      "fpr": 0.1933,
+      "tpr": 0.7078,
+      "threshold": 0.4
+    },
+    {
+      "fpr": 0.2086,
+      "tpr": 0.7273,
+      "threshold": 0.38
+    },
+    {
+      "fpr": 0.2362,
+      "tpr": 0.7338,
+      "threshold": 0.35
+    },
+    {
+      "fpr": 0.2699,
+      "tpr": 0.7727,
+      "threshold": 0.33
+    },
+    {
+      "fpr": 0.2914,
+      "tpr": 0.8052,
+      "threshold": 0.3
+    },
+    {
+      "fpr": 0.316,
+      "tpr": 0.8247,
+      "threshold": 0.28
+    },
+    {
+      "fpr": 0.3405,
+      "tpr": 0.8701,
+      "threshold": 0.25
+    },
+    {
+      "fpr": 0.3712,
+      "tpr": 0.8831,
+      "threshold": 0.23
+    },
+    {
+      "fpr": 0.411,
+      "tpr": 0.8896,
+      "threshold": 0.2
+    },
+    {
+      "fpr": 0.4601,
+      "tpr": 0.9091,
+      "threshold": 0.17
+    },
+    {
+      "fpr": 0.5061,
+      "tpr": 0.9286,
+      "threshold": 0.15
+    },
+    {
+      "fpr": 0.5491,
+      "tpr": 0.9481,
+      "threshold": 0.13
+    },
+    {
+      "fpr": 0.5951,
+      "tpr": 0.9545,
+      "threshold": 0.1
+    },
+    {
+      "fpr": 0.6564,
+      "tpr": 0.974,
+      "threshold": 0.07
+    },
+    {
+      "fpr": 0.7669,
+      "tpr": 0.9805,
+      "threshold": 0.05
+    },
+    {
+      "fpr": 0.865,
+      "tpr": 0.9935,
+      "threshold": 0.03
+    },
+    {
+      "fpr": 1,
+      "tpr": 1,
+      "threshold": 0
+    }
+  ],
+  "feature_importance": [
+    {
+      "name": "monthly_charges",
+      "label": "Monthly charges ($)",
+      "coefficient": 0.6701,
+      "abs_coefficient": 0.6701,
+      "direction": "increases_churn"
+    },
+    {
+      "name": "support_tickets",
+      "label": "Support tickets (90d)",
+      "coefficient": 0.6013,
+      "abs_coefficient": 0.6013,
+      "direction": "increases_churn"
+    },
+    {
+      "name": "contract_Two year",
+      "label": "Contract: Two year",
+      "coefficient": -0.5934,
+      "abs_coefficient": 0.5934,
+      "direction": "reduces_churn"
+    },
+    {
+      "name": "tenure",
+      "label": "Tenure (months)",
+      "coefficient": -0.5637,
+      "abs_coefficient": 0.5637,
+      "direction": "reduces_churn"
+    },
+    {
+      "name": "payment_method_Electronic check",
+      "label": "Payment: Electronic check",
+      "coefficient": 0.3432,
+      "abs_coefficient": 0.3432,
+      "direction": "increases_churn"
+    },
+    {
+      "name": "internet_service_No",
+      "label": "Internet: None",
+      "coefficient": -0.2919,
+      "abs_coefficient": 0.2919,
+      "direction": "reduces_churn"
+    },
+    {
+      "name": "contract_One year",
+      "label": "Contract: One year",
+      "coefficient": -0.2755,
+      "abs_coefficient": 0.2755,
+      "direction": "reduces_churn"
+    },
+    {
+      "name": "tech_support_Yes",
+      "label": "Tech support: Yes",
+      "coefficient": -0.257,
+      "abs_coefficient": 0.257,
+      "direction": "reduces_churn"
+    },
+    {
+      "name": "total_charges",
+      "label": "Total charges ($)",
+      "coefficient": -0.2394,
+      "abs_coefficient": 0.2394,
+      "direction": "reduces_churn"
+    },
+    {
+      "name": "internet_service_Fiber optic",
+      "label": "Internet: Fiber optic",
+      "coefficient": 0.231,
+      "abs_coefficient": 0.231,
+      "direction": "increases_churn"
+    },
+    {
+      "name": "paperless_billing_Yes",
+      "label": "Paperless billing: Yes",
+      "coefficient": 0.1524,
+      "abs_coefficient": 0.1524,
+      "direction": "increases_churn"
+    },
+    {
+      "name": "senior_citizen_Yes",
+      "label": "Senior citizen: Yes",
+      "coefficient": 0.1202,
+      "abs_coefficient": 0.1202,
+      "direction": "increases_churn"
+    },
+    {
+      "name": "payment_method_Credit card (automatic)",
+      "label": "Payment: Credit card (auto)",
+      "coefficient": -0.0742,
+      "abs_coefficient": 0.0742,
+      "direction": "reduces_churn"
+    },
+    {
+      "name": "payment_method_Mailed check",
+      "label": "Payment: Mailed check",
+      "coefficient": 0.0609,
+      "abs_coefficient": 0.0609,
+      "direction": "increases_churn"
+    }
+  ],
+  "contract_churn_rates": [
+    {
+      "category": "Month-to-month",
+      "total": 1291,
+      "churn_rate": 0.4748
+    },
+    {
+      "category": "One year",
+      "total": 588,
+      "churn_rate": 0.2058
+    },
+    {
+      "category": "Two year",
+      "total": 521,
+      "churn_rate": 0.0729
+    }
+  ],
+  "tenure_distribution": [
+    {
+      "bucket": "0–12m",
+      "retained": 262,
+      "churned": 315
+    },
+    {
+      "bucket": "13–24m",
+      "retained": 365,
+      "churned": 243
+    },
+    {
+      "bucket": "25–36m",
+      "retained": 413,
+      "churned": 137
+    },
+    {
+      "bucket": "37–48m",
+      "retained": 324,
+      "churned": 62
+    },
+    {
+      "bucket": "49–60m",
+      "retained": 178,
+      "churned": 13
+    },
+    {
+      "bucket": "61–72m",
+      "retained": 86,
+      "churned": 2
+    }
+  ]
+}
